@@ -1,0 +1,12 @@
+Pre-requisite for multiple device instances -- device driver
+
+VFS structures
+1. struct file
+    f_ops
+
+2. struct inode
+    i_rdev
+    i_cdev (in union)
+    i_devices
+
+3. container_of macro

@@ -1,0 +1,3 @@
+1. In pchar_read() and pchar_write(), print the pid and program name of the calling process. Hint: "current" macro returns pointer to task_struct.
+
+2. In pseudo char device driver with multiple devices, ensure that only one process is dealing with a device instance. If device is opened by a process, another process should not be able to open it i.e. it should be blocked until the owner process has closed the device.

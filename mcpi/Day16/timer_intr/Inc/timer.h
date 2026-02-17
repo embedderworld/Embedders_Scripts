@@ -1,0 +1,18 @@
+/*
+ * timer.h
+ *
+ *  Created on: Apr 3, 2025
+ *      Author: admin
+ */
+
+#ifndef TIMER_H_
+#define TIMER_H_
+
+#include "stm32f4xx.h"
+
+#define PCLK		16000000
+#define TIM_PR		16000
+
+void TimerInit(uint32_t ms);
+
+#endif /* TIMER_H_ */

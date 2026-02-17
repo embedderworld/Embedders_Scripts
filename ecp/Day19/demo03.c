@@ -1,0 +1,33 @@
+#include<stdio.h>
+
+int main(void)
+{
+	int num = 0x11223344;
+	char *ptr = (char *)&num;
+
+	if(*ptr == 0x44)
+		printf("Little Endian\n");
+	else
+		printf("Big Endian\n");
+	return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

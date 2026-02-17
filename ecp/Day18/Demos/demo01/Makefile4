@@ -1,0 +1,29 @@
+
+TARGET=main
+
+CSRCS=$(TARGET).c
+CSRCS+=mymath.c menu.c
+
+COBJS=$(CSRCS:.c=.o)
+
+CC=gcc
+
+
+$(TARGET).out: $(COBJS)
+	$(CC) $^ -o $@
+
+%.o: %.c
+	$(CC) -c $<
+
+run:
+	./$(TARGET).out
+
+clean:
+	rm $(TARGET).out *.o
+
+.phony: run clean
+
+
+
+
+

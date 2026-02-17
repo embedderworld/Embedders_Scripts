@@ -1,0 +1,34 @@
+
+##Laptop/PC -- Kernel compilation steps (on Ubuntu)
+
+Install all kernel compilation tools:
+	> sudo apt-get install build-essential libncurses-dev bison flex libssl-dev libelf-dev
+	> sudo apt-get install dwarves
+	> sudo apt-get install zstd
+	
+1. Download kernel 6.5.10 from kernel.org.
+2. Extract the kernel using tar command or using UI.
+3. Copy current kernel config into the dir by name ".config".
+	> make menuconfig
+	> make -j8 bzImage
+	> make -j8 modules
+	> sudo make INSTALL_MOD_STRIP=1 modules_install
+	> sudo make install
+------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

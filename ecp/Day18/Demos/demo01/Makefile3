@@ -1,0 +1,31 @@
+
+TARGET=main
+
+CC=gcc
+
+
+$(TARGET).out: $(TARGET).o mymath.o menu.o
+	$(CC) $^ -o $@
+
+# % - stem
+
+# Automatic variables
+#	$@ - automatically evaluates to target of the rule
+#	$^ - automatically evaluates to list of all dependancies of the rule
+#	$< -automatcically evaluates to first or corresponding dependancy
+
+%.o: %.c
+	$(CC) -c $<
+
+run:
+	./$(TARGET).out
+
+clean:
+	rm $(TARGET).out *.o
+
+.phony: run clean
+
+
+
+
+

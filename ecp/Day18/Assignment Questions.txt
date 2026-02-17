@@ -1,0 +1,14 @@
+Assignment Questions
+ 1. check number is divisible by 4.
+ 2. find next divisible by 4 for given number.
+ 3. find previous divisible by 4 for given number.
+ 4. check nth bit of register
+ 5. set nth bit of register
+ 6. clear nth bit of register
+ 7. toggle nth bit of register
+ 8. set bits 12 to 15 of register
+ 9. clear bits 17 to 20 of register
+ 10. read value from bit 19 to 24 of register
+ 11. write value on bit 8 to 15 of register
+ 12. wait while bit 4 of register is 0
+ 13. wait while bit 4 of register is 1

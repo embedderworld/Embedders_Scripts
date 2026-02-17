@@ -1,0 +1,7 @@
+1. Glow alternate LEDs in pair.
+
+2. Glow all LEDs one by one, off them all together and repeat it.
+
+3. Show binary pattern on four LEDs from 0 to F
+MSB			LSB
+PD15	PD14	PD13	PD12

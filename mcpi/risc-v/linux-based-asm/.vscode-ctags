@@ -1,0 +1,17 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	0.0.0	//
+$(PROGRAM).o	Makefile	/^$(PROGRAM).o: $(PROGRAM).s$/;"	t
+$(PROGRAM).out	Makefile	/^$(PROGRAM).out: $(PROGRAM).o$/;"	t
+AS	Makefile	/^AS=riscv64-linux-gnu-as$/;"	m
+CC	Makefile	/^CC=riscv64-linux-gnu-gcc$/;"	m
+LD	Makefile	/^LD=riscv64-linux-gnu-ld$/;"	m
+LDFLAGS	Makefile	/^LDFLAGS=-static -lc$/;"	m
+PROGRAM	Makefile	/^PROGRAM=demo07$/;"	m
+clean	Makefile	/^clean:$/;"	t
+debug	Makefile	/^debug: $(PROGRAM).out$/;"	t
+run	Makefile	/^run: $(PROGRAM).out$/;"	t

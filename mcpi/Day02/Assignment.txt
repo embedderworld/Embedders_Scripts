@@ -1,0 +1,5 @@
+Rewrite all GPIO LED functions again. Pass LED pin to functions. (Functions should to initialization/on/off of only given pin).
+
+void led_init(uint8_t pin);
+void led_on(uint8_t pin);
+void led_off(uint8_t pin);

@@ -1,0 +1,6 @@
+1. Implement ioctl() operation for pchar device driver to resize the fifo to given size.
+
+2. Modify pchar device driver to handle multiple device instances. The number of device instances will be passed as module parameter.
+    e.g. cmd> sudo insmod pchar.ko DEVCNT=2
+    
+3. In pchar device driver with multiple device instances, if buffer is empty, the reader process should be blocked. It will wake up, when some data is written in the buffer.

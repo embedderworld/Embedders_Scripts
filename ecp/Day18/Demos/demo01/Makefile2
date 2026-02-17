@@ -1,0 +1,30 @@
+
+TARGET=main
+
+CC=gcc
+
+
+$(TARGET).out: $(TARGET).o mymath.o menu.o
+	$(CC) $(TARGET).o mymath.o menu.o -o $(TARGET).out
+
+$(TARGET).o: $(TARGET).c
+	$(CC) -c $(TARGET).c
+
+mymath.o: mymath.c
+	$(CC) -c mymath.c
+
+menu.o: menu.c
+	$(CC) -c menu.c
+
+run:
+	./$(TARGET).out
+
+clean:
+	rm $(TARGET).out *.o
+
+.phony: run clean
+
+
+
+
+

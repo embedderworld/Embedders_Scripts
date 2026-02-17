@@ -1,0 +1,106 @@
+## User Related Command
+	
+    $sudo adduser username
+    
+	*Creates a new user named username.
+	*It also creates a home directory (/home/username) and prompts for a password.
+	
+    $sudo adduser username groupname 
+    	*add user to gtp
+	
+    $sudo passwd username
+	*Sets or changes the password for username.
+	--------------------------------------------------------------------------------
+
+	1. List All User
+		$cat /etc/passwd
+	2. Show Only Group Names
+		$cut -d: -f1 /etc/passwd
+	3. List Currently Logged-in Users
+		$who  or $whoami
+		
+	---------------------------------------------------
+    $sudo deluser username
+	-Removes username from the system, but their home directory and files remain.
+	
+    $sudo deluser --remove-home username
+	-Deletes username and removes their home directory.
+	
+    $sudo deluser -r username
+	-Equivalent to --remove-home, it removes username along with their home 	  	   directory and mail spool.
+------------------------------------------------------------------------------------------	
+## Checking Group Membership
+    $groups
+	-Displays the groups of the current user.
+    $groups username
+	-Shows the groups that username belongs to.
+	
+	------------------------------------------------
+	1. List All Groups
+		$cat /etc/group
+	2. Show Only Group Names
+		$cut -d: -f1 /etc/group
+	3. List Groups for a Specific User
+		$groups username
+		
+	---------------------------------------------------
+
+    # Creating and Deleting Groups
+	-$sudo addgroup groupname
+	    -Creates a new group called groupname.
+	    
+	-$sudo delgroup groupname
+	    -Deletes the group groupname (only if no users are in it).
+	    
+    # Modifying User Group Membership
+	$sudo usermod -a -G groupname username
+            -Adds username to the secondary group groupname.
+	    -The -a (append) option is important; without it, the user would be 
+	    removed  from other groups.
+	    
+       $sudo usermod -g groupname username
+	    -Changes the primary group of username to groupname.
+------------------------------------------------------------------------------------------	
+##chgrp
+-It is used to change the group ownership of a file or directory.
+-You must be the file owner or have sudo privileges to change the group.
+-The specified group must already exist on the system.
+
+      -$chgrp group file
+	-Changes the group ownership of file to group
+      $chgrp -R groupname directory
+      	-(-R for Recursive)
+      	-This changes the group of the directory and all files/subdirectories inside it.
+	
+----------------------------------------------------------------------------------------
+	
+## chown
+-It is used to change the owner or group of a file or directory.
+	-1.Change Only File Owner
+	   $sudo chown user file
+	   	-Changes the owner of file to user and group remains unchanged.
+	2.Change Only the Group
+	   $sudo chown :group file
+	   	-Changes the group of file to group without modifying the owner.
+	3.Change Both Owner and Group
+	   $sudo chown user:group file
+		-Changes the owner to user and the group to group.
+	4.Change Ownership Recursively (-R)
+	   $sudo chown -R user file
+		-Changes the owner of file and all its contents (if it's a directory).	
+	5.Change Ownership of a Symbolic Link (-h)
+          $sudo chown -h user file
+          	-Changes the owner of a symbolic link, not the file it points to.
+---------------------------------------------------------------------------------------
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
